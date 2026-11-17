@@ -1,16 +1,20 @@
 [package]
-name = "cryoglyph"
-description = "Fast, simple 2D text rendering for wgpu. A fork of glyphon for iced."
-version = "0.1.0"
+name = "ignit-cryoglyph"
+description = "Fast, simple 2D text rendering for wgpu (Ignit fork)"
+version = "0.1.0-ignit.1"
 edition = "2024"
 authors = ["Héctor Ramón Jiménez <hector@hecrj.dev>"]
-repository = "https://github.com/iced-rs/cryoglyph"
+repository = "https://forgejo.sakul-flee.de/SakulFlee/Ignit-Cryoglyph"
 license = "MIT OR Apache-2.0 OR Zlib"
+documentation = "https://docs.rs/ignit-cryoglyph"
+
+[lib]
+name = "cryoglyph"
 
 [dependencies]
 wgpu = { version = "30", default-features = false, features = ["wgsl"] }
 etagere = "0.2"
-cosmic-text = "0.19"
+cosmic-text = { package = "ignit-cosmic-text", version = "0.19.0-ignit.1" }
 lru = { version = "0.16", default-features = false }
 rustc-hash = "2"
 

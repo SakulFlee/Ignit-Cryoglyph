@@ -1,10 +1,14 @@
 <div align="center">
 
-# cryoglyph
+# cryoglyph (Ignit fork)
 
-[![Crates.io](https://img.shields.io/crates/v/cryoglyph.svg)](https://crates.io/crates/cryoglyph)
-[![License](https://img.shields.io/crates/l/cryoglyph.svg)](https://github.com/iced-rs/cryoglyph/blob/master/LICENSE)
-[![Downloads](https://img.shields.io/crates/d/cryoglyph.svg)](https://crates.io/crates/cryoglyph)
+> This is the Ignit fork of `cryoglyph`, published as `ignit-cryoglyph`.
+> It tracks upstream commit `6b341f2ea339abaf86b8add2cff317e7d8607ce9` and
+> uses `ignit-cosmic-text` for text shaping.
+
+[![Crates.io](https://img.shields.io/crates/v/ignit-cryoglyph.svg)](https://crates.io/crates/ignit-cryoglyph)
+[![License](https://img.shields.io/crates/l/ignit-cryoglyph.svg)](https://github.com/iced-rs/cryoglyph/blob/master/LICENSE)
+[![Downloads](https://img.shields.io/crates/d/ignit-cryoglyph.svg)](https://crates.io/crates/ignit-cryoglyph)
 [![Test Status](https://img.shields.io/github/actions/workflow/status/iced-rs/cryoglyph/test.yml?branch=master&event=push&label=test)](https://github.com/iced-rs/cryoglyph/actions)
 [![Discord Server](https://img.shields.io/discord/628993209984614400?label=&labelColor=6A7EC2&logo=discord&logoColor=ffffff&color=7389D8)](https://discord.gg/3xZJ65GAhd)
 
