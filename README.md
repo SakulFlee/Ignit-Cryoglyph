@@ -2,6 +2,10 @@
 
 # cryoglyph (Ignit fork)
 
+> [!WARNING]
+> This fork has been **ARCHIVED** and is no longer maintained or updated, as Ignit versions 1.7 and later replaced Iced with a custom made UI system instead!
+> For it's replacement, check the [ui crate](https://gitlab.com/ignit-gfx/Ignit/-/tree/main/Crates/ui).
+
 > This is the Ignit fork of `cryoglyph`, published as `ignit-cryoglyph`.
 > It tracks upstream commit `6b341f2ea339abaf86b8add2cff317e7d8607ce9` and
 > uses `ignit-cosmic-text` for text shaping.
